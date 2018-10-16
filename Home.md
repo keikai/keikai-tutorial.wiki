@@ -12,4 +12,4 @@ Welcome to the keikai-tutorial wiki!
 | ON_SHEET_VISIBLE, ON_SHEET_ACTIVATE, ON_SHEET_ADD, ON_SHEET_DELETE, ON_SHEET_MOVE, ON_SHEET_RENAME| sheetEvent|
 | ON_AUX_ACTION  | AuxActionEvent  |
 | ON_HYPERLINK_CLICK |CellHyperlinkEvent |
-|ON_SHAPE_CLICK, 
+|ON_SHAPE_CLICK, ON_SHAPE_ACTION | ShapeEvent |
