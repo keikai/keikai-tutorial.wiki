@@ -4,7 +4,7 @@ Welcome to the keikai-tutorial wiki!
 A project to demonstrate how to integrate ZK framework with Keikai.
 
 # Event Name - Event Class 
-Keikai passes different event objects for different events, here are we list event class and their related event class:
+Keikai passes different event objects for different events, the event constant and their related event class are:
 ## CellMouseEvent
 * ON_CELL_CLICK 
 * ON_CELL_RIGHT_CLICK
