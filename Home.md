@@ -12,7 +12,7 @@ Keikai passes different event objects for different events, the event constant a
 * ON_CELL_MOUSE_ENTER
 * ON_CELL_MOUSE_LEAVE
 ## RangeSelectEvent
-* ON_MOVE_FOCUS, 
+* ON_MOVE_FOCUS
 * ON_SELECTION_CHANGE
 ## RangeKeyEvent
 * ON_KEY_DOWN
