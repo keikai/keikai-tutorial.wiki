@@ -51,3 +51,7 @@ Keikai passes different event objects for different events, the event constant a
 ## ShapeEvent
 * ON_SHAPE_CLICK
 * ON_SHAPE_ACTION
+
+
+# Customize Form Control Style
+Each form control is an HTML element that has its own CSS class, so you can customize their style by overriding rules of their CSS class e.g. `.k-ctrl-button`
