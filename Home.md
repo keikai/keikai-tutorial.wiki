@@ -4,17 +4,19 @@ Welcome to the keikai-tutorial wiki!
 A project to demonstrate how to integrate ZK framework with Keikai.
 
 # Supported Hotkeys
-* Ctrl-C | Copy
-* Ctrl-X | Cut
-* Ctrl-V | Paste
-* Ctrl-Z | Undo
-* Ctrl-Y | Redo
+* Ctrl+C | Copy
+* Ctrl+X | Cut
+* Ctrl+V | Paste
+* Ctrl+Z | Undo
+* Ctrl+Y | Redo
+* Ctrl+A | select all / selects the current region that contains data
 * Delete  | Clear Content
 * Esc                        | Clear or Copy/Cut Clipboard
 * Up/Down/Left/Right         | Move Focus
 * Shift + Up/Down/Left/Right | Update Selection
 * Ctrl + Up/Down/Left/Right | Move the Focus to the Edge
 * PageUp / PageDown
+
 
 # Event Name - Event Class 
 Keikai passes different event objects for different events, the event constant and their related event class are:
