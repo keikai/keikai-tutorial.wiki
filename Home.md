@@ -1,5 +1,7 @@
 Welcome to the keikai-tutorial wiki!
 
+# Read the [blog](https://keikai.io/blog/) to know more about Keikai
+
 # [ZK + keikai project](https://github.com/keikai/keikai-demo)
 A project to demonstrate how to integrate ZK framework with Keikai.
 
