@@ -6,12 +6,17 @@ Welcome to the keikai-tutorial wiki!
 A project to demonstrate how to integrate ZK framework with Keikai.
 
 
-# Hide Built-in Context Menu
-If we show a custom context menu, then we need to hide built-in context menu to avoid showing 2 context menus.
+# Component UI customization
+Keikai UI is configurable through a data attribute:
+
+* `data-show-context-menu`
+* `data-show-toolbar`
+* `data-show-sheet-tabs`
+
+For example, to hide built-in context menu:
+
 ```xml
-<zk xmlns:x="xhtml" xmlns:n="native" xmlns:ca="client/attribute">
-        <div id="spreadsheet" width="1300px" height="700px" ca:data-show-context-menu="false"/>
-</zk>
+<div id="spreadsheet" data-show-context-menu="false"/>
 ```
 
 
