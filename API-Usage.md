@@ -74,11 +74,3 @@ spreadsheet.addEventListener(Events.ON_CELL_RIGHT_CLICK, (CellMouseEvent cellMou
 
 spreadsheet.addEventListener(Events.ON_KEY_DOWN, (RangeKeyEvent rangeKeyEvent) -> {});
 ```
-
-# Hide Built-in Context Menu
-If we show a custom context menu, then we need to hide built-in context menu to avoid showing 2 context menus.
-```xml
-<zk xmlns:x="xhtml" xmlns:n="native" xmlns:ca="client/attribute">
-        <div id="myss" width="1300px" height="700px" ca:data-show-context-menu="false"/>
-</zk>
-```
