@@ -10,7 +10,7 @@ A project to demonstrate how to integrate ZK framework with Keikai.
 If we show a custom context menu, then we need to hide built-in context menu to avoid showing 2 context menus.
 ```xml
 <zk xmlns:x="xhtml" xmlns:n="native" xmlns:ca="client/attribute">
-        <div id="myss" width="1300px" height="700px" ca:data-show-context-menu="false"/>
+        <div id="spreadsheet" width="1300px" height="700px" ca:data-show-context-menu="false"/>
 </zk>
 ```
 
