@@ -52,3 +52,14 @@ please refer to https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-pl
 
 * For complete options, you can check with the command:
 `./keikai --help`
+
+# How to start the tutorial project with gradle
+##  Linux / Mac
+
+### Gradle wrapper
+`./gradlew appRun`
+
+## Window
+
+### Gradle wrapper
+`gradlew appRun`
