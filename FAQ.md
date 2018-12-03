@@ -47,11 +47,21 @@ modify the configurations of jetty-maven-plugin in pom.xml
 please refer to https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html
 
 
+
 # Start Keikai server with different port and address
 `./keikai  -—port=9999 -—address=192.168.1.1`
 
 * For complete options, you can check with the command:
 `./keikai --help`
+
+
+
+## Connect to a Different Keikai Server Address
+By default, this project connects to a Keikai server at `localhost:8888`. If you wish to connect to a different address, please append a query string with the `server` key:
+ 
+ `http://localhost:8080/tutorial/editor?server=10.1.1.1:8888`
+
+
 
 # How to start the tutorial project with gradle
 ##  Linux / Mac
