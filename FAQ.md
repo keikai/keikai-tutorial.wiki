@@ -45,3 +45,10 @@ modify the configurations of jetty-maven-plugin in pom.xml
 <jvmArgs>-Xmx4096m</jvmArgs>
 ```
 please refer to https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-plugin.html
+
+
+# Start Keikai server with different port and address
+`./keikai  -—port=9999 -—address=192.168.1.1`
+
+* For complete options, you can check with the command:
+`./keikai --help`
