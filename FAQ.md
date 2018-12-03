@@ -56,7 +56,7 @@ please refer to https://www.eclipse.org/jetty/documentation/9.4.x/jetty-maven-pl
 
 
 
-## Connect to a Different Keikai Server Address
+# Connect to a Different Keikai Server Address
 By default, this project connects to a Keikai server at `localhost:8888`. If you wish to connect to a different address, please append a query string with the `server` key:
  
  `http://localhost:8080/tutorial/editor?server=10.1.1.1:8888`
