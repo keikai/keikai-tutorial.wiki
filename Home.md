@@ -19,6 +19,12 @@ For example, to hide built-in context menu:
 <div id="spreadsheet" data-show-context-menu="false"/>
 ```
 
+## disable a feature
+
+```java
+spreadsheet.setUserActionEnabled(AuxAction.ADD_SHEET, false);
+```
+
 
 # Supported Hotkeys
 * Ctrl+C | Copy
