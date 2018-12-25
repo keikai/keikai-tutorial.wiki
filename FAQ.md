@@ -83,17 +83,13 @@ Just like [Excel](https://support.office.com/en-us/article/excel-specifications-
 # How to debug
 
 ## Range API runtime error
-Since Keikai client API actually sends a command to a Keikai server to execute operations instead of 
-For example, if you call a Keikai java client API, and it produces an error. Please scoll down to check the last error stack trace:
+Since Keikai client API actually sends a command to a Keikai server to execute operations remotely instead of executing it locally. So such the error caused by setter API can't show a line number of your program. For example, if you call a Keikai java client API, and it produces an error. Please scoll down to check the last error stack trace:
 
 ```
 socketPool-2-eventThread-1] ERROR io.keikai.client.kms.KMSClient - Remote server runtime error: ca3q13499ub36:["{"winId":"ca3q13499ub36","cmd":"Range.setValue","data":{"sheetId":"*nuv0HGJiwkBd4.XeDZOOTXPp","range":"a1a","bookName":"Book1.xlsx","value":"a1s"}}"]
 Bad state: No element
 #0      ...
 ```
-I the You can check 
-`"cmd":"Range.setValue"`
-`"range":"a1a"`
+Then You can check `"cmd":"Range.setValue"`, `"range":"a1a"` in that Json data, that means you the error is caused by `Range.setValue()` and the range is `a1a`. So you can search you code with the detail and found the root cause:
 
-* Cause: 
 setting value on a non-existed cell: `spreadsheet.getRange("a1a").setValue("123");`
