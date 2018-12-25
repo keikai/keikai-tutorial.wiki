@@ -73,3 +73,8 @@ By default, this project connects to a Keikai server at `localhost:8888`. If you
 
 ### Gradle wrapper
 `gradlew appRun`
+
+# Maximal column/row of a sheet
+Just like Excel
+Maximal column number: 16,384 (XFC)
+Maximal row number: 1,048,576
