@@ -78,3 +78,13 @@ By default, this project connects to a Keikai server at `localhost:8888`. If you
 Just like [Excel](https://support.office.com/en-us/article/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3):
 * Maximal column number: 16,384 (XFD)
 * Maximal row number: 1,048,576
+
+
+# How to debug
+Scoll down to check the last error stack trace:
+
+```
+socketPool-2-eventThread-1] ERROR io.keikai.client.kms.KMSClient - Remote server runtime error: ca3q13499ub36:["{"winId":"ca3q13499ub36","cmd":"Range.setValue","data":{"sheetId":"*nuv0HGJiwkBd4.XeDZOOTXPp","range":"a1a","bookName":"Book1.xlsx","value":"a1s"}}"]
+Bad state: No element
+#0      ...
+```
