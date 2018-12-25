@@ -75,6 +75,6 @@ By default, this project connects to a Keikai server at `localhost:8888`. If you
 `gradlew appRun`
 
 # Maximal column/row of a sheet
-Just like Excel
-Maximal column number: 16,384 (XFC)
-Maximal row number: 1,048,576
+Just like [Excel](https://support.office.com/en-us/article/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3):
+* Maximal column number: 16,384 (XFC)
+* Maximal row number: 1,048,576
