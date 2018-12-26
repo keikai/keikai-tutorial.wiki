@@ -1,13 +1,13 @@
-# Wrong version between keikai client and server
-When you visit the demo page, if you see the error:
+# Wrong version between Keikai client and server
+When you visit a page with Keikai, if you see the error:
 
 ![architecture.png](https://github.com/keikai/keikai-tutorial/blob/master/images/inconsistentVersion.png)
 
-That means the version of keikai java client is inconsistent with the server. The message also tells you both the client and server version you use. You need to make both version consistent, so you can either:
-* [Contact us](https://keikai.io/#contact) to download another version of keikai server
-* Change keikai client version of this tutorial project
+That means the version of Keikai Java client is inconsistent with the server. The message also tells you both the client and server version you use. You need to make both version consistent, so you can either:
+* [Contact us](https://keikai.io/#contact) to download another version of Keikai server
+* Change Keikai client version of this tutorial project
 
-## How to change the keikai client version:
+## How to change the Keikai client version:
 Just modify the version string in the corresponding file depending on which tool you run this project. 
 
 ### Maven
@@ -24,7 +24,7 @@ build.gradle
  
  
 # Import Larger Files
-Importing larger files require larger heap size. Here are peak heap size consumed by an application server. Please reference it to specify your server's heap size.
+Importing larger files require a larger heap size. Here are peak heap size consumed by an application server. Please reference it to specify your server's heap size.
 
 | File size | Number of Cells| Peak Heap Size| 
 | --------- | -------------- | ------------------ |
@@ -35,7 +35,7 @@ Importing larger files require larger heap size. Here are peak heap size consume
 If you wish to try importing large files, please increase your heap size accordingly. 
 You can increase the heap size with JVM arguments:
 
-## gradle
+## Gradle
 `gradle appRun -Dorg.gradle.jvmargs=-Xmx4g`
 
 
