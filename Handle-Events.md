@@ -35,9 +35,9 @@ Keikai passes different event objects for different events, the event constant a
 # Mouse Hover
 You need to enable hover event first.
 ```java
-Settings clone = Settings.DEFAULT_SETTINGS.clone();
-clone.set(Settings.Key.SPREADSHEET_CONFIG, Maps.toMap("enableMouseEvent", true));
-Spreadsheet spreadsheet = Keikai.newClient(..., clone);
+Settings mySettings = Settings.DEFAULT_SETTINGS.clone();
+mySettings.set(Settings.Key.SPREADSHEET_CONFIG, Maps.toMap("enableMouseEvent", true));
+Spreadsheet spreadsheet = Keikai.newClient(..., mySettings);
 ```
 
 Then add listeners:
