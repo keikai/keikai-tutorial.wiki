@@ -33,12 +33,15 @@ Keikai passes different event objects for different events, the event constant a
 * ON_SHAPE_ACTION
 
 # Mouse Hover
-
+You need to enable hover event first.
 ```java
 Settings clone = Settings.DEFAULT_SETTINGS.clone();
 clone.set(Settings.Key.SPREADSHEET_CONFIG, Maps.toMap("enableMouseEvent", true));
 Spreadsheet spreadsheet = Keikai.newClient(..., clone);
+```
 
+Then add listeners:
+```java
 spreadsheet.addEventListener(Events.ON_CELL_MOUSE_ENTER, mouseEnterHandler::apply);
 spreadsheet.addEventListener(Events.ON_CELL_MOUSE_LEAVE, mouseEnterHandler::apply);
 ```
