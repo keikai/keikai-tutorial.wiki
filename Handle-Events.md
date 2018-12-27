@@ -33,7 +33,9 @@ Keikai passes different event objects for different events, the event constant a
 * ON_SHAPE_ACTION
 
 # Mouse Hover
-You need to enable hover event first.
+Notice that if you enabled this feature, it will generate a mass of mouse events (onCellMouseEnter and onCellMouseLeave) to Keikai and Java server.
+
+You need to enable this feature first.
 ```java
 Settings mySettings = Settings.DEFAULT_SETTINGS.clone();
 mySettings.set(Settings.Key.SPREADSHEET_CONFIG, Maps.toMap("enableMouseEvent", true));
