@@ -25,6 +25,15 @@ For example, to hide built-in context menu:
 spreadsheet.setUserActionEnabled(AuxAction.ADD_SHEET, false);
 ```
 
+# copy & paste
+Keikai currently doesn't support to paste content copied from an external application (e.g. Excel, text editor) with "Paste" button in the toolbar:
+"Paste" button on the toolbar
+"paste" item in the context menu
+
+It will show a warning:
+`Please use shortcut ⌘V to paste what you cut or copied.`
+
+Since a browser need a user-granted permission to access system clipboard.
 
 # Supported Hotkeys
 * Ctrl+C | Copy
