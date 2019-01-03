@@ -1,0 +1,1 @@
+Since Keikai server runs in a single thread for DartVM architecture, it doesn't perform well when there are lots of concurrent request from browsers at the same time.
