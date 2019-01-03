@@ -44,7 +44,7 @@ server {
     }
 
     location /s/api/dart/ {
-        alias /home/ubuntu/keikai9999/keikai-server/dart/build/web/client/dart/;
+        alias /KEIKAI-SERVER-FOLDER/keikai/src/web/client/dart/;
     }
     location ~ \/.*\/s\/api\/dart\/(.*)[^\.js|^\.svg|^\.ttf]$ {
         rewrite \/.*\/s\/api\/dart\/(.*)[^\.js|^\.svg|^\.ttf]$ /s/api/dart/main.dart.js;
