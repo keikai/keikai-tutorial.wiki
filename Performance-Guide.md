@@ -34,6 +34,10 @@ server {
 
     client_max_body_size 100m;
 
+    location / {
+        proxy_pass http://app-server:8080;
+    }
+
     location ~ /ws/(.*) {
         if ($http_upgrade = "websocket") {
             proxy_pass http://keikai-server:8888;
@@ -54,9 +58,6 @@ server {
     }
     location ~ \/.*\/s\/api\/dart\/packages\/(.*)$ {
         rewrite \/.*\/s\/api\/dart\/packages\/(.*)$ /s/api/dart/packages/$1;
-    }
-    location / {
-        proxy_pass http://app-server:8080;
     }
 }
 ```
