@@ -1,15 +1,13 @@
 Since Keikai server runs in a single thread for DartVM architecture, it doesn't perform well when there are lots of concurrent requests from browsers at the same time.
 
-We can put a reverse proxy server to serve static JavaScript files between Keikai server and browsers to improve 
+We can put a reverse proxy server to serve static JavaScript files between Keikai server and browsers to improve the performance.
 
 browser  <----> reverse proxy  <---> application server & Keikai server
 
-# Nginx Configuration
-For faster loading static files, we could use with nginx.
+# Proxy Server Configuration Example
 
-* Example for default.conf
-  * Keikai server port: 8888
-  * application server port: 8080
+## Nginx 
+
 ```
 http {
     gzip on;
@@ -34,10 +32,12 @@ server {
 
     client_max_body_size 100m;
 
+    # map all requests to default port to application server
     location / {
         proxy_pass http://app-server:8080;
     }
 
+    # map a websocket request to Keikai server
     location ~ /ws/(.*) {
         if ($http_upgrade = "websocket") {
             proxy_pass http://keikai-server:8888;
@@ -47,6 +47,7 @@ server {
         proxy_set_header Connection "Upgrade";
     }
 
+    # serve static files of Keikai server
     location /s/api/dart/ {
         alias /KEIKAI-SERVER-FOLDER/keikai/src/web/client/dart/;
     }
