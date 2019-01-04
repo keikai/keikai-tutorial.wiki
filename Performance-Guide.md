@@ -62,3 +62,4 @@ server {
     }
 }
 ```
+[Nginx Doc](https://nginx.org/en/docs/)
