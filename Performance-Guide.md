@@ -5,6 +5,7 @@ We can put a reverse proxy server to serve static JavaScript files between Keika
 browser  <----> reverse proxy  <---> application server & Keikai server
 
 # Proxy Server Configuration Example
+Here is a Nginx (as a proxy server) sample configuration.
 
 ## Nginx 
 
