@@ -1,6 +1,4 @@
-Since Keikai server runs in a single thread for DartVM architecture, it doesn't perform well when there are lots of concurrent requests from browsers at the same time.
-
-We can put a reverse proxy server to serve static JavaScript files between Keikai server and browsers to improve the performance.
+Since Keikai server runs in a single thread for DartVM architecture, we can put a reverse proxy server to serve static JavaScript files between Keikai server and browsers to handle lots of concurrent requests from browsers at the same time.
 
 browser  <----> reverse proxy  <---> application server & Keikai server
 
