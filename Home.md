@@ -12,6 +12,7 @@ Keikai UI is configurable through a data attribute:
 * `data-show-context-menu`
 * `data-show-toolbar`
 * `data-show-sheet-tabs`
+* `data-show-formula-bar`
 
 For example, to hide built-in context menu:
 
