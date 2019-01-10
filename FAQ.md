@@ -93,3 +93,27 @@ Bad state: No element
 Then You can check `"cmd":"Range.setValue"`, `"range":"a1a"` in that Json data, that means you the error is caused by `Range.setValue()` and the range is `a1a`. So you can search you code with the detail and found the root cause:
 
 setting value on a non-existed cell: `spreadsheet.getRange("a1a").setValue("123");`
+
+
+# Session Timeout
+Keikai keeps sending requests to an application server to avoid session timeout.
+
+If there is a proxy server between your application and browsers, and you see such message:
+```
+The action you request is no longer available.
+This is normally caused by timeout.
+You have to reload the page and try again.
+```
+
+Open developer tool to check if there is an error similar like:
+`POST http://localhost:8080/appContextPath/kk 404 (Not Found)`
+
+That's because the proxy maps [path-a] to [path-b] so that keikai keep-alive request doesn't send to the correct path. Then finally a session expires.
+
+You need to specify the target context path:
+```java
+        Settings settings = Settings.DEFAULT_SETTINGS.clone();
+        settings.set(Settings.Key.CONTEXT_PATH, "TheRealApplicationContentPath");
+        Keikai.newClient(keikaiServerAddress, settings);
+```
+
