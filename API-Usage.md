@@ -74,3 +74,6 @@ spreadsheet.addEventListener(Events.ON_CELL_RIGHT_CLICK, (CellMouseEvent cellMou
 
 spreadsheet.addEventListener(Events.ON_KEY_DOWN, (RangeKeyEvent rangeKeyEvent) -> {});
 ```
+
+# Tooltip on a Sheet
+`spreadsheet.getWorksheet().setTooltip("my tooltip")`
