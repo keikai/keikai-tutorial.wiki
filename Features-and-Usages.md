@@ -1,3 +1,15 @@
+# Supported Chart Type:
+* AreaChart
+* LineChart 
+* RadarChart
+* ScatterChart scatterchart.xlsx scatterLineChart.xlsx
+* PieChart
+* Pie3DChart 
+* DoughnutChart
+* BarChart
+* Bar3DChart 
+* BubbleChar bubblechart.xlsx
+
 # Exceeding Maximal Column Warning
 When you insert a column, if you see the alert:
 
