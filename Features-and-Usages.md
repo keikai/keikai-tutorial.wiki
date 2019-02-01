@@ -9,6 +9,7 @@
 * BarChart
 * Bar3DChart 
 * BubbleChar bubblechart.xlsx
+<!-- https://github.com/zkoss/keikai/issues/901 -->
 
 # Exceeding Maximal Column Warning
 When you insert a column, if you see the alert:
