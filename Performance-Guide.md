@@ -1,9 +1,12 @@
 Since Keikai server runs in a single thread for DartVM architecture, we can put a reverse proxy server to serve static JavaScript files between Keikai server and browsers to handle lots of concurrent requests from browsers at the same time.
 
-browser  <----> reverse proxy  <---> application server & Keikai server
+browser  <----> reverse proxy  <---> application server & Keikai engine
 
 # Proxy Server Configuration Example
-Here is a Nginx (as a proxy server) sample configuration.
+Here is an Nginx (as a proxy server) sample configuration.
+
+* Keikai engine port: 8888
+* application server port: 8080
 
 ## Nginx 
 
